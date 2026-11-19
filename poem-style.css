@@ -1,0 +1,17 @@
+.poem {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 1.1em;
+  line-height: 1.6;
+  max-width: 32em;
+  margin: 2em auto;           /* centres the block */
+  padding-left: 1.5em;
+  border-left: 3px solid #b8a27a;
+}
+.poem-author {
+  display: block;
+  text-align: right;
+  font-style: normal;
+  font-size: 0.9em;
+  margin-top: 1em;
+}
